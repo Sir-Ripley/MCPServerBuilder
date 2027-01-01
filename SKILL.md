@@ -81,3 +81,7 @@ the incomplete package instead of fetching a substitute.
   package works on your machine, then follow the workflow top to bottom.
   Scripts print plain-language results and use exit codes (0 = ok) so
   agents can branch on them.
+
+## Best practices
+
+Keep tools read-only by default; validate every input; return structured errors agents can act on; version your tool schemas and changelog them.
